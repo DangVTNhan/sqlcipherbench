@@ -1,7 +1,7 @@
 {
-  "wall_time_s": 1.5226179170422256,
-  "cpu_mean": 39.2625,
-  "rss_peak_mb": 63.546875,
+  "wall_time_s": 1.550910749938339,
+  "cpu_mean": 55.900000000000006,
+  "rss_peak_mb": 89.34375,
   "extra": {
     "updates": 10000
   }

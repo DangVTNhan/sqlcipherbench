@@ -16,8 +16,10 @@ def apply_pragmas(conn: sqlite3.Connection, page_size: Optional[int] = None):
     cur.execute(f"PRAGMA wal_autocheckpoint={CONFIG.pragmas.wal_autocheckpoint};")
     if page_size:
         cur.execute(f"PRAGMA page_size={page_size};")
-    # optional: cache size
     cur.execute(f"PRAGMA cache_size={CONFIG.pragmas.cache_size_pages};")
+    # Parity pragmas across engines
+    cur.execute("PRAGMA temp_store=MEMORY;")
+    cur.execute("PRAGMA mmap_size=268435456;")
     cur.close()
 
 

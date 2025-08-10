@@ -7,7 +7,7 @@ class Pragmas:
     journal_mode: str = "WAL"
     synchronous: str = "FULL"
     wal_autocheckpoint: int = 1000  # pages
-    cache_size_pages: int = -200000  # default for 1KB pages; engines may override
+    cache_size_pages: int = -50000  # ~200MB at 4KB page size
 
 
 @dataclass

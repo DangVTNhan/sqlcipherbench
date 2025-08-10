@@ -18,7 +18,7 @@ class HybridIndexedEngine:
         self.db_path = db_path
         os.makedirs(os.path.dirname(db_path), exist_ok=True)
         self.conn = sqlite3.connect(db_path, isolation_level=None)
-        apply_pragmas(self.conn)
+        apply_pragmas(self.conn, page_size=4096)
         self.key = key
 
     def init_schema(self, schema_path: str):

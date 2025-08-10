@@ -9,7 +9,7 @@ class SQLiteEngine:
         self.db_path = db_path
         os.makedirs(os.path.dirname(db_path), exist_ok=True)
         self.conn = sqlite3.connect(db_path, isolation_level=None)  # autocommit by default; we'll manage transactions
-        apply_pragmas(self.conn)
+        apply_pragmas(self.conn, page_size=4096)
 
     def init_schema(self, schema_path: str):
         load_schema(self.conn, schema_path)
