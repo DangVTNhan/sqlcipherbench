@@ -1,0 +1,9 @@
+{
+  "wall_time_s": 5.086495332885534,
+  "cpu_mean": 87.404,
+  "rss_peak_mb": 78.828125,
+  "extra": {
+    "rows": 100000,
+    "batch_size": 1000
+  }
+}

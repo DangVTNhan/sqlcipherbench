@@ -1,0 +1,4 @@
+psutil>=5.9
+cryptography>=42
+pysqlcipher3-binary>=1.0.4 ; platform_system != 'Windows'
+

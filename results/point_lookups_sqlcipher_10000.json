@@ -1,0 +1,8 @@
+{
+  "wall_time_s": 0.1411577919498086,
+  "cpu_mean": 41.1,
+  "rss_peak_mb": 58.6875,
+  "extra": {
+    "lookups": 10000
+  }
+}
